@@ -1,0 +1,70 @@
+{
+    "config": {
+        "step": {
+            "user": {
+                "title": "BWT MonService einrichten",
+                "description": "Richte die Integration BWT MonService ein.",
+                "data": {
+                    "username": "E-Mail-Adresse",
+                    "password": "Passwort",
+                    "host": "IP-Adresse des Geräts (optional)"
+                }
+            }
+        },
+        "error": {
+            "invalid_auth": "Ungültige Zugangsdaten",
+            "cannot_connect": "Verbindung zum BWT-Dienst fehlgeschlagen",
+            "unknown": "Unbekannter Fehler"
+        },
+        "abort": {
+            "already_configured": "Dieses Konto ist bereits eingerichtet."
+        }
+    },
+    "options": {
+        "step": {
+            "init": {
+                "title": "Optionen für BWT MonService",
+                "description": "Passe die Einstellungen der Integration an.",
+                "data": {
+                    "scan_interval": "Aktualisierungsintervall (Minuten)"
+                }
+            }
+        }
+    },
+    "entity": {
+        "sensor": {
+            "water_consumption": {
+                "name": "Wasserverbrauch"
+            },
+            "regenerations_today": {
+                "name": "Regenerationen"
+            },
+            "last_seen": {
+                "name": "Zuletzt gesehen"
+            },
+            "serial_number": {
+                "name": "Seriennummer"
+            },
+            "service_date": {
+                "name": "Wartungstermin"
+            }
+        },
+        "binary_sensor": {
+            "connected": {
+                "name": "Verbunden"
+            },
+            "online": {
+                "name": "Online"
+            },
+            "connectable": {
+                "name": "Verbindung möglich"
+            },
+            "power_outage": {
+                "name": "Stromausfall"
+            },
+            "salt_alarm": {
+                "name": "Salzalarm"
+            }
+        }
+    }
+}
